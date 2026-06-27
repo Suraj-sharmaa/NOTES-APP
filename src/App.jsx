@@ -1,60 +1,34 @@
 import React, { useState } from 'react'
-import { useActionState } from 'react'
-
 
 const App = () => {
+
+const [first, setfirst] = useState( [10 ,20 ,30] )
+
+function clickbtn(){
+ 
+  const arr =[...first];
+  arr.push(99);
+  setfirst(arr)
   
 
-  //  const [num, setnum] = useState(20)
 
 
-  //     function clickview(){
-  //       console.log(setnum)
 
-  //       setnum(38)
 
-        //  console.log(setnum)
-
-const [num, setnum] = useState(0)
-
-if(change === 5){
-  console.log("CONGO , DEAR")
-}
-
-function change(){
-
-  setnum(num+1)
-
-  
-}
-function changetwo(){
-
-  setnum(num-1)
 }
 
 
-      
 
-return (
+
+
+
+
+  return (
     <div>
-
-      {/* <h1>the value is {num}</h1> */}
-      {/* <button  onClick={clickview}>click here</button> */}
-
-
-      <button onClick={change}>INCREMENT</button>
-      <button  onClick={changetwo}>DECREMENT</button>
-
-      <p> {num}</p>
-
-   
-
-
-
-
-      
+      <h1>{first}</h1>
+      <button onClick={clickbtn}>click me</button>
     </div>
   )
-
 }
+
 export default App
